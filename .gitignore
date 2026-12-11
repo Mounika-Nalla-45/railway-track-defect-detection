@@ -1,0 +1,23 @@
+# Virtual environment and IDE files
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Django local database and secrets
+db.sqlite3
+.env
+*.log
+
+# Generated graphs (they are recreated by running the models)
+media/
+
+# Windows junk
+Thumbs.db
+desktop.ini
+# Don't upload archives
+*.zip
