@@ -9,6 +9,8 @@
 ## Modules (railway_app/modelsdl)
 preprocessing, perceptron, mlp, cnn, resnet, efficientnet, convnext, vit, rnn, lstm, gru, transformer, nanogpt
 (each model trains for at most 5 epochs on 28x28 grayscale images; nanoGPT is a patch generator, not a classifier).
+.\.venv\Scripts\python.exe -m railway_app.modelsdl.preprocessing
+.\.venv\Scripts\python.exe -m railway_app.modelsdl.perceptron
 
 ## Run
 Install Python 3.11, then double-click `run.bat`, or:
